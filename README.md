@@ -38,7 +38,43 @@ It allows users to securely create, edit, store, and manage their personal journ
 | **React Router** | SPA Navigation |
 
 
-## 📂 Project Structure
 
- 
+---
+
+## 🔧 Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Dharsh110/Daily_Jorunal.git
+cd Daily_Jorunal
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Set up Firebase
+
+Create a file:
+
+.env.local
+
+
+Add your Firebase config:
+
+VITE_FIREBASE_API_KEY=your_key
+VITE_FIREBASE_AUTH_DOMAIN=your_domain
+VITE_FIREBASE_PROJECT_ID=your_project_id
+VITE_FIREBASE_STORAGE_BUCKET=your_bucket
+VITE_FIREBASE_MESSAGING_SENDER_ID=your_id
+VITE_FIREBASE_APP_ID=your_app_id
+
+4️⃣ Start development server
+npm run dev
+
+📦 Build for Production
+npm run build
+
+🛡️ Security & Privacy
+All journal entries are private to the user.
+Firebase authentication ensures secure access.
+Firestore rules restrict unauthorized read/write access.
+
 
