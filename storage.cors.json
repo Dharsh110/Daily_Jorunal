@@ -1,0 +1,33 @@
+[
+  {
+    "origin": [
+      "https://daily-journal-3155d.web.app",
+      "https://daily-journal-3155d.firebaseapp.com",
+      "http://localhost:5173",
+      "http://127.0.0.1:5173",
+      "http://localhost:4173"
+    ],
+    "method": ["GET", "HEAD", "PUT", "POST", "DELETE"],
+    "responseHeader": [
+      "Authorization",
+      "Content-Type",
+      "Content-MD5",
+      "x-goog-meta-*",
+      "X-Goog-Upload-Protocol",
+      "X-Goog-Upload-Command",
+      "X-Goog-Upload-Offset",
+      "X-Goog-Upload-File-Name",
+      "X-Goog-Upload-Header-Content-Length",
+      "X-Goog-Upload-Content-Type",
+      "X-Goog-Upload-URL",
+      "X-Goog-Upload-Status",
+      "X-Goog-Upload-Chunk-Granularity",
+      "X-Goog-Upload-Control-URL",
+      "X-Goog-API-Client",
+      "X-Client-Data",
+      "x-firebase-gmpid",
+      "x-firebase-appcheck"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]
